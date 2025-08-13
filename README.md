@@ -2,6 +2,12 @@
 
 A modern, full-stack URL shortening application built with the MERN stack (MongoDB, Express.js, React, Node.js).
 
+## 🌐 Live Demo
+
+**GitHub Pages Version**: [https://amarasravya.github.io/mern-url-shortener/](https://amarasravya.github.io/mern-url-shortener/)
+
+*Note: The GitHub Pages version uses a public API for URL shortening. For full functionality with database storage, use the complete MERN stack version.*
+
 ## 🚀 Features
 
 - **URL Shortening**: Transform long URLs into short, shareable links
@@ -71,6 +77,25 @@ npm start
 ```
 
 The application will be available at `http://localhost:5000`
+
+## 🌐 GitHub Pages Deployment
+
+This repository includes a static version that can be deployed to GitHub Pages:
+
+### Automatic Deployment
+1. The repository is configured with GitHub Actions for automatic deployment
+2. When you push to the `main` branch, it automatically deploys to GitHub Pages
+3. The live site will be available at: `https://amarasravya.github.io/mern-url-shortener/`
+
+### Manual Setup (if needed)
+1. Go to your repository Settings
+2. Navigate to "Pages" in the sidebar
+3. Set Source to "GitHub Actions"
+4. The workflow will automatically build and deploy your site
+
+### Static vs Full Version
+- **Static Version** (`index.html`): Uses TinyURL API, works on GitHub Pages
+- **Full Version** (`server.js` + `public/`): Complete MERN stack with database
 
 ## 📁 Project Structure
 
